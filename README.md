@@ -9,6 +9,6 @@ W / up arrow = move up
 
 S / down arrow = move down
 
-Spacebar = attack
+Spacebar/ Right click = attack
 
 Enjoy!!!
