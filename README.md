@@ -13,3 +13,6 @@ S / down arrow = move down
 Spacebar/ Right click = attack
 
 Enjoy!!!
+
+## The screenshot:
+<img width="1089" height="613" alt="image" src="https://github.com/user-attachments/assets/cd44c0a5-d604-4043-9f51-efbb99d18dd7" />
